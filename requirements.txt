@@ -1,0 +1,7 @@
+praw
+facebook-scraper
+requests
+beautifulsoup4
+APScheduler
+python-dotenv
+rich
